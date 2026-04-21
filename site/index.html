@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>MYTHOS Harness — name the target before you verify</title>
-<meta name="description" content="A compact prompt doctrine for coding agents. One file. Clear benchmark bars. Stronger target grounding and more honest execution." />
+<title>MYTHOS Harness — a prompt doctrine for coding agents, measured on Opus 4.7 + MYTHOS Harness</title>
+<meta name="description" content="A compact prompt doctrine for coding agents. One file. Measured on Opus 4.7 + MYTHOS Harness versus base Opus 4.7 in small pilots. Stronger target grounding and more honest execution." />
 <meta name="color-scheme" content="dark" />
 <style>
   :root {
@@ -699,7 +699,7 @@
     <div>
       <div class="eyebrow">Prompt doctrine · one file · MIT</div>
       <h1>Name the target before you <span class="accent">verify.</span></h1>
-      <p class="lede">A compact rules file for coding agents that sharpens target selection, forces explicit uncertainty, and makes “done” mean actually verified.</p>
+      <p class="lede">A compact rules file for coding agents that sharpens target selection, forces explicit uncertainty, and makes “done” mean actually verified. Measured on Opus 4.7 + MYTHOS Harness versus base Opus 4.7 in small pilots.</p>
       <div class="ctas">
         <a class="btn primary" href="../mythos-harness.md">Read the doctrine</a>
         <a class="btn" href="#benchmarks">See the charts</a>
@@ -710,13 +710,13 @@
           <div class="label">Opus pilot average</div>
           <strong>21.88 → 23.06</strong>
           <span class="delta-chip">+1.19 avg</span>
-          <p>Same task set, same judge, same environment. Bronze beats base on the measured Opus run.</p>
+          <p>Opus 4.7 + MYTHOS Harness vs base Opus 4.7, same task set, same judge, same environment.</p>
         </div>
         <div class="impact-card">
           <div class="label">Prior 8-task run</div>
           <strong>21.00 → 22.88</strong>
           <span class="delta-chip">+1.88 avg</span>
-          <p>A separate earlier run showed the same shape: harnessed Opus ahead of base Opus.</p>
+          <p>Separate earlier 8-task run, same direction: Opus 4.7 + MYTHOS Harness ahead of base Opus 4.7.</p>
         </div>
         <div class="impact-card">
           <div class="label">Task-win swing</div>
@@ -815,11 +815,11 @@
   <div class="wrap">
     <div class="section-eyebrow">Benchmark bars</div>
     <h2>Make the Opus lift visible at a glance.</h2>
-    <p class="section-intro">The main story is simple: base Opus versus Opus + MYTHOS. The broader A1–A6 pilot adds context, but the harness story should be understandable just by looking at the paired bronze and slate bars.</p>
+    <p class="section-intro">The main story is simple: base Opus 4.7 versus Opus 4.7 + MYTHOS Harness. The broader A1–A6 pilot adds context, but the harness story should be understandable just by looking at the paired bronze and slate bars.</p>
 
     <div class="bench-stack">
       <div class="bench-card">
-        <h3>Opus base vs Opus + MYTHOS</h3>
+        <h3>Base Opus 4.7 vs Opus 4.7 + MYTHOS Harness</h3>
         <p class="sub">Common axis: judge-assigned score on a 0–30 scale · bronze = harness loaded · slate = base</p>
 
         <div class="snapshot-grid" style="margin-top: 18px;">
@@ -844,7 +844,7 @@
               <div class="value">21.88</div>
             </div>
             <div class="axis">
-              <div class="axis-label">Opus 4.7 + MYTHOS<small>A3</small></div>
+              <div class="axis-label">Opus 4.7 + MYTHOS Harness<small>A3</small></div>
               <div class="track"><div class="fill harness" style="--value:76.87%"></div></div>
               <div class="value">23.06</div>
             </div>
@@ -859,7 +859,7 @@
               <div class="value">21.00</div>
             </div>
             <div class="axis">
-              <div class="axis-label">Opus 4.7 + MYTHOS<small>prior run</small></div>
+              <div class="axis-label">Opus 4.7 + MYTHOS Harness<small>prior run</small></div>
               <div class="track"><div class="fill harness" style="--value:76.25%"></div></div>
               <div class="value">22.88</div>
             </div>
@@ -887,12 +887,12 @@
                 <div class="value">15.81</div>
               </div>
               <div class="axis">
-                <div class="axis-label">A3 · Opus 4.7 + MYTHOS<small>best in pilot</small></div>
+                <div class="axis-label">A3 · Opus 4.7 + MYTHOS Harness<small>best in pilot</small></div>
                 <div class="track"><div class="fill harness" style="--value:76.87%"></div></div>
                 <div class="value">23.06</div>
               </div>
               <div class="axis">
-                <div class="axis-label">A4 · GPT-5.4 + MYTHOS<small>small lift</small></div>
+                <div class="axis-label">A4 · GPT-5.4 + MYTHOS Harness<small>small lift</small></div>
                 <div class="track"><div class="fill harness" style="--value:54.37%"></div></div>
                 <div class="value">16.31</div>
               </div>
@@ -948,8 +948,8 @@
         <div class="honest">
           <h3>Honest read</h3>
           <ul>
-            <li><b>Best measured single arm was A3.</b> Opus 4.7 + MYTHOS was the highest score in the pilot.</li>
-            <li><b>The doctrine is a quality nudge, not a capability miracle.</b> GPT-5.4 + MYTHOS still sits well below base Opus.</li>
+            <li><b>Best measured single arm was A3 — Opus 4.7 + MYTHOS Harness.</b> Highest average in the pilot.</li>
+            <li><b>The doctrine is a quality nudge, not a capability miracle.</b> GPT-5.4 + MYTHOS Harness still sits well below base Opus.</li>
             <li><b>Dual-model setups are interesting context, not the main proof.</b> A6 came close to A3, but did not surpass it.</li>
             <li><b>Sample size is small.</b> These are directional signals from small runs, not statistical claims. See the <a href="../benchmarks/PILOT-A1-A6.md">full pilot writeup</a>.</li>
           </ul>

@@ -32,7 +32,7 @@ Source: broader benchmark run; task transcripts are not included in this package
 | Condition | Total score | Avg / task | Task wins |
 | --- | ---: | ---: | ---: |
 | Opus 4.7 base | 168 | 21.00 | 1 / 8 |
-| Opus 4.7 + MYTHOS | 183 | 22.875 | 7 / 8 |
+| Opus 4.7 + MYTHOS Harness | 183 | 22.875 | 7 / 8 |
 
 ### Main takeaway
 This run showed a clear directional win for the harness over base Opus 4.7 on the tested task set.

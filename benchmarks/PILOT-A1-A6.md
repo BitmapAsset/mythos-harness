@@ -14,7 +14,7 @@ This document is the long-form companion to the summary table in the [README](..
 - The MYTHOS Harness doctrine produced a measurable but modest improvement on both base models tested.
 - On the stronger base (Opus 4.7), adding the harness moved the per-task average from **21.875 → 23.062** and task wins from **1 → 5** out of 8.
 - On the weaker base (GPT-5.4), adding the harness moved the per-task average from **15.812 → 16.312** and task wins remained **0**.
-- A dual-model executor+judge arrangement (Opus executor + GPT-5.4 judge, "A6") came close to Opus + MYTHOS but did not surpass it on this pilot.
+- A dual-model executor+judge arrangement (Opus executor + GPT-5.4 judge, "A6") came close to Opus 4.7 + MYTHOS Harness but did not surpass it on this pilot.
 - A separate prior Opus-only benchmark (8 tasks) showed the same shape: harness > base, with 7/8 task wins.
 
 The win is real but small. Treat the doctrine as a quality nudge, not a capability multiplier.
@@ -87,8 +87,8 @@ Each task was scored on a fixed rubric by the judge model. Scores per task are b
 | --- | --- | ---: | ---: |
 | A1 | Opus 4.7 base | 21.875 | 1 |
 | A2 | GPT-5.4 base | 15.812 | 0 |
-| A3 | Opus 4.7 + MYTHOS | **23.062** | **5** |
-| A4 | GPT-5.4 + MYTHOS | 16.312 | 0 |
+| A3 | Opus 4.7 + MYTHOS Harness | **23.062** | **5** |
+| A4 | GPT-5.4 + MYTHOS Harness | 16.312 | 0 |
 | A5 | GPT-5.4 executor + Opus judge (harness on executor) | 22.312 | 2 |
 | A6 | Opus executor + GPT-5.4 judge (harness on executor) | 22.875 | 4 |
 
@@ -99,7 +99,7 @@ Each task was scored on a fixed rubric by the judge model. Scores per task are b
 | A3 − A1 (Opus: harness vs base) | **+1.187** | +4 |
 | A4 − A2 (GPT-5.4: harness vs base) | +0.500 | 0 |
 | A6 − A1 (dual-model with Opus executor vs base Opus) | +1.000 | +3 |
-| A3 − A6 (Opus + MYTHOS vs dual-model) | +0.187 | +1 |
+| A3 − A6 (Opus 4.7 + MYTHOS Harness vs dual-model) | +0.187 | +1 |
 | A5 − A2 (GPT-5.4 executor with Opus judge vs base GPT-5.4) | +6.500 | +2 |
 
 ### Prior Opus-only benchmark (8 tasks)
@@ -109,7 +109,7 @@ A separate, earlier measurement run on a different 8-task suite, scoring totals 
 | Condition | Total score | Avg / task | Task wins |
 | --- | ---: | ---: | ---: |
 | Opus 4.7 base | 168 | 21.00 | 1 / 8 |
-| Opus 4.7 + MYTHOS | 183 | 22.88 | 7 / 8 |
+| Opus 4.7 + MYTHOS Harness | 183 | 22.88 | 7 / 8 |
 
 The two runs are independent and used different task sets, but they agree on direction and rough magnitude.
 
@@ -118,8 +118,8 @@ The two runs are independent and used different task sets, but they agree on dir
 ## Honest takeaways
 
 1. **The harness helps.** Both bases improved on average when the doctrine was loaded. The improvement was larger on the stronger base in absolute terms.
-2. **It does not transmute capability.** GPT-5.4 + MYTHOS is still well below Opus 4.7 base. The doctrine does not close model-capability gaps; it polishes the model you already have.
-3. **The best single-arm result was A3 — Opus 4.7 + MYTHOS.** If the goal is the highest measured per-task average, that is the configuration to use.
+2. **It does not transmute capability.** GPT-5.4 + MYTHOS Harness is still well below Opus 4.7 base. The doctrine does not close model-capability gaps; it polishes the model you already have.
+3. **The best single-arm result was A3 — Opus 4.7 + MYTHOS Harness.** If the goal is the highest measured per-task average, that is the configuration to use.
 4. **Dual-model is interesting but did not win.** A6 (Opus executor, GPT-5.4 judge) beat plain base Opus and came within 0.187 of A3. That is close enough that a different task set could flip the order. Treat A6 and A3 as roughly equivalent under this pilot, with A3 nominally ahead.
 5. **Judge variance matters.** Swapping the judge changed scores by more than the harness effect on the weaker base. Any single-judge benchmark of this size should be read with that in mind.
 6. **GPT-5.4's harness gain was real but small** (+0.500 avg, no win flips). The doctrine is more useful when the underlying model already has the capacity to act on it.

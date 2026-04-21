@@ -1,10 +1,14 @@
 # MYTHOS Harness
 
-> A small, opinionated prompt layer that makes coding agents name the target before they act, say what they haven't checked, and finish what they start.
+<p align="center">
+  <img src="./banner.svg" alt="MYTHOS Harness — name the target, tag the uncertainty, finish or revert." width="100%" />
+</p>
 
-MYTHOS Harness is a one-file doctrine you paste into an agent's system prompt (or load as a rule file in a harness like Claude Code, Codex CLI, or your own orchestrator). It does not ship a model, a runtime, or an SDK. It ships a set of constraints that move the agent from "sounds confident" to "named the target, tagged the uncertainty, finished or reverted."
+> One file. Four constraints. Measurably sharper target grounding on Opus 4.7 + MYTHOS Harness versus base Opus 4.7 in small-sample pilots.
 
-It is model-agnostic in principle. It has been measured on Claude Opus 4.7 and GPT-5.4 in a small pilot (see `benchmarks/`). Gains on those setups were real but modest and setup-dependent — no magic, just fewer wrong-target actions.
+MYTHOS Harness is a prompt doctrine you paste into a coding agent's system prompt. It pushes the agent to name the target before acting, tag claims as known / inferred / guessed, resist unrequested abstraction, and report what was actually run before declaring done.
+
+It ships no model, no runtime, and no SDK — just a single Markdown file. The clean proof artifact is Opus 4.7 + MYTHOS Harness versus base Opus 4.7 on small task sets (see `benchmarks/`). The gains are real but modest and setup-dependent; re-run on your own suite before relying on them.
 
 ---
 
@@ -71,12 +75,12 @@ Full writeups:
 - [`benchmarks/CORE-HARNESS-BENCHMARKS.md`](./benchmarks/CORE-HARNESS-BENCHMARKS.md)
 - [`benchmarks/PILOT-A1-A6.md`](./benchmarks/PILOT-A1-A6.md)
 
-**Core harness benchmarks (the main story):**
+**Core harness benchmarks — Opus 4.7 + MYTHOS Harness vs base Opus 4.7 (the main story):**
 
 | Condition | Total score | Avg / task | Task wins |
 | --- | ---: | ---: | ---: |
 | Opus 4.7 base | 168 | 21.00 | 1 / 8 |
-| Opus 4.7 + MYTHOS | 183 | 22.88 | 7 / 8 |
+| Opus 4.7 + MYTHOS Harness | 183 | 22.88 | 7 / 8 |
 
 **Combined-workflow pilot (separate context, not the core harness proof):**
 
@@ -84,17 +88,17 @@ Full writeups:
 | --- | --- | ---: | ---: |
 | A1 | Opus 4.7 base | 21.875 | 1 |
 | A2 | GPT-5.4 base | 15.812 | 0 |
-| A3 | Opus 4.7 + MYTHOS | **23.062** | **5** |
-| A4 | GPT-5.4 + MYTHOS | 16.312 | 0 |
-| A5 | GPT-5.4 + MYTHOS executor + Opus judge | 22.312 | 2 |
+| A3 | Opus 4.7 + MYTHOS Harness | **23.062** | **5** |
+| A4 | GPT-5.4 + MYTHOS Harness | 16.312 | 0 |
+| A5 | GPT-5.4 + MYTHOS Harness executor + Opus judge | 22.312 | 2 |
 | A6 | Opus executor + GPT-5.4 judge | 22.875 | 4 |
 
 Honest read of the numbers:
 
 - The **core harness benchmarks** are the strongest evidence that MYTHOS Harness improves Opus 4.7 on the measured task sets.
 - The combined-workflow pilot is useful context, but it is a broader systems experiment, not the cleanest proof artifact for the harness itself.
-- A dual-model executor+judge arrangement (A6) beat plain base Opus, but did not beat Opus + MYTHOS on this pilot.
-- The win is real but modest. This package supports a narrow claim of **observed gains in these benchmark runs**, not a statistical or state-of-the-art claim.
+- A dual-model executor+judge arrangement (A6) beat plain base Opus, but did not beat Opus 4.7 + MYTHOS Harness on this pilot.
+- The win is real but modest. This package supports a narrow claim of **observed gains for Opus 4.7 + MYTHOS Harness in these small-sample runs**, not a statistical or state-of-the-art claim.
 - Re-run it on your own suite if you want stronger confidence.
 
 ---
@@ -104,7 +108,7 @@ Honest read of the numbers:
 - **Not a model.** This repository ships a prompt doctrine, not Anthropic's Mythos Preview model. See [`DISCLAIMER.md`](./DISCLAIMER.md) for the naming clarification.
 - **Not an evaluation framework.** It is four pages of constraints. Measurement lived in a separate pilot harness.
 - **Not a replacement for a good system prompt.** It is additive. If your base prompt is weak, MYTHOS will not fix that.
-- **Small-sample pilot evidence.** The package summarizes two harness-favoring benchmark runs in [`benchmarks/CORE-HARNESS-BENCHMARKS.md`](./benchmarks/CORE-HARNESS-BENCHMARKS.md), but there is still no statistical significance test, no public reproducibility package, and no third-party replication.
+- **Small-sample pilot evidence only.** The package summarizes two harness-favoring benchmark runs in [`benchmarks/CORE-HARNESS-BENCHMARKS.md`](./benchmarks/CORE-HARNESS-BENCHMARKS.md), but there is still no statistical significance test, no public reproducibility package, and no third-party replication.
 - **Not affiliated** with Anthropic, OpenAI, or any other company. See [`DISCLAIMER.md`](./DISCLAIMER.md).
 
 ---

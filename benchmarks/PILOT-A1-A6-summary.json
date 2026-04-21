@@ -71,7 +71,7 @@
     {"comparison": "A3 - A1 (Opus: harness vs base)", "avg_delta": 1.187, "win_delta": 4},
     {"comparison": "A4 - A2 (GPT-5.4: harness vs base)", "avg_delta": 0.500, "win_delta": 0},
     {"comparison": "A6 - A1 (Opus dual-model vs Opus base)", "avg_delta": 1.000, "win_delta": 3},
-    {"comparison": "A3 - A6 (Opus + MYTHOS vs dual-model)", "avg_delta": 0.187, "win_delta": 1}
+    {"comparison": "A3 - A6 (Opus 4.7 + MYTHOS Harness vs dual-model)", "avg_delta": 0.187, "win_delta": 1}
   ],
   "prior_opus_only_benchmark": {
     "task_count": 8,
@@ -83,9 +83,9 @@
   },
   "honest_takeaways": [
     "Adding the harness produced a measurable but modest gain on both base models.",
-    "Best single arm in the pilot was A3 (Opus 4.7 + MYTHOS).",
-    "Best dual-model arrangement (A6) beat plain base Opus but did not beat Opus + MYTHOS.",
-    "GPT-5.4 + MYTHOS remained well below Opus 4.7 base. The doctrine does not close model-capability gaps.",
+    "Best single arm in the pilot was A3 (Opus 4.7 + MYTHOS Harness).",
+    "Best dual-model arrangement (A6) beat plain base Opus but did not beat Opus 4.7 + MYTHOS Harness.",
+    "GPT-5.4 + MYTHOS Harness remained well below Opus 4.7 base. The doctrine does not close model-capability gaps.",
     "Judge variance (A1 vs A6) is large enough that single-judge scoring should be treated as directional only."
   ],
   "caveats": [
