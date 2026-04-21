@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "pilot": "MYTHOS Harness A1-A6 cross-model pilot",
+  "status": "pilot_directional_only",
+  "scope": {
+    "models_measured": [
+      "Claude Opus 4.7",
+      "GPT-5.4"
+    ],
+    "mythos_preview_measured": false,
+    "task_set": "coding-style task prompts not included in package",
+    "judge_type": "single-judge, model-scored",
+    "human_regrading": false,
+    "multi_run_averaging": false,
+    "latency_or_cost_measured": false
+  },
+  "arms": [
+    {
+      "id": "A1",
+      "executor": "Claude Opus 4.7",
+      "harness": "none",
+      "judge": "Claude Opus 4.7",
+      "avg_score": 21.875,
+      "wins": 1
+    },
+    {
+      "id": "A2",
+      "executor": "GPT-5.4",
+      "harness": "none",
+      "judge": "Claude Opus 4.7",
+      "avg_score": 15.812,
+      "wins": 0
+    },
+    {
+      "id": "A3",
+      "executor": "Claude Opus 4.7",
+      "harness": "MYTHOS",
+      "judge": "Claude Opus 4.7",
+      "avg_score": 23.062,
+      "wins": 5,
+      "best_overall_in_pilot": true
+    },
+    {
+      "id": "A4",
+      "executor": "GPT-5.4",
+      "harness": "MYTHOS",
+      "judge": "Claude Opus 4.7",
+      "avg_score": 16.312,
+      "wins": 0
+    },
+    {
+      "id": "A5",
+      "executor": "GPT-5.4",
+      "harness": "MYTHOS",
+      "judge": "Claude Opus 4.7",
+      "avg_score": 22.312,
+      "wins": 2,
+      "notes": "GPT-5.4 executor with Opus judge; judge swap accounts for most of the lift over A4"
+    },
+    {
+      "id": "A6",
+      "executor": "Claude Opus 4.7",
+      "harness": "MYTHOS",
+      "judge": "GPT-5.4",
+      "avg_score": 22.875,
+      "wins": 4,
+      "notes": "Opus executor with GPT-5.4 judge; close to A3 but did not surpass it"
+    }
+  ],
+  "deltas": [
+    {"comparison": "A3 - A1 (Opus: harness vs base)", "avg_delta": 1.187, "win_delta": 4},
+    {"comparison": "A4 - A2 (GPT-5.4: harness vs base)", "avg_delta": 0.500, "win_delta": 0},
+    {"comparison": "A6 - A1 (Opus dual-model vs Opus base)", "avg_delta": 1.000, "win_delta": 3},
+    {"comparison": "A3 - A6 (Opus + MYTHOS vs dual-model)", "avg_delta": 0.187, "win_delta": 1}
+  ],
+  "prior_opus_only_benchmark": {
+    "task_count": 8,
+    "conditions": [
+      {"id": "opus_base", "total": 168, "avg_per_task": 21.0, "task_wins": 1},
+      {"id": "opus_plus_mythos", "total": 183, "avg_per_task": 22.875, "task_wins": 7}
+    ],
+    "notes": "Independent earlier run on a different 8-task suite. Same directional result as A1-A6."
+  },
+  "honest_takeaways": [
+    "Adding the harness produced a measurable but modest gain on both base models.",
+    "Best single arm in the pilot was A3 (Opus 4.7 + MYTHOS).",
+    "Best dual-model arrangement (A6) beat plain base Opus but did not beat Opus + MYTHOS.",
+    "GPT-5.4 + MYTHOS remained well below Opus 4.7 base. The doctrine does not close model-capability gaps.",
+    "Judge variance (A1 vs A6) is large enough that single-judge scoring should be treated as directional only."
+  ],
+  "caveats": [
+    "Small sample, single-digit tasks per arm.",
+    "Single-judge scoring; no human regrading.",
+    "Task prompts are not included in this package, so the run is not independently reproducible from this repository alone.",
+    "No latency or cost measurement.",
+    "No multi-run averaging."
+  ],
+  "disclaimer_reference": "../DISCLAIMER.md",
+  "long_form_writeup": "PILOT-A1-A6.md"
+}
