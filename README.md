@@ -10,6 +10,12 @@ MYTHOS Harness is a prompt doctrine you paste into a coding agent's system promp
 
 It ships no model, no runtime, and no SDK — just a single Markdown file. The clean proof artifact: **Opus 4.7 + MYTHOS Harness won 7 of 8 tasks (22.88 avg) vs base Opus 4.7 at 1 of 8 (21.00 avg)** in an 8-task run (see `benchmarks/`). The average-score gap is modest; the task-win flip is the louder signal. Small-sample and setup-dependent — re-run on your own suite before relying on it.
 
+<p align="center">
+  <img src="./assets/benchmark-chart.svg" alt="Benchmark summary showing base Opus 4.7 at 1 of 8 task wins and Opus 4.7 plus MYTHOS Harness at 7 of 8 task wins, with honest average score bars at 21.00 and 22.88." width="92%" />
+</p>
+
+<p align="center"><sub>Core 8-task run. Same task family, same single-judge setup, same environment. Bronze = Opus 4.7 + MYTHOS Harness. Slate = base Opus 4.7.</sub></p>
+
 ---
 
 ## Why you might want this
@@ -22,6 +28,20 @@ Most coding-agent failures in practice are not reasoning failures. They are:
 - Declaring done on unverified output.
 
 MYTHOS Harness is four short sections that push back on exactly those four patterns. No config, no knobs. Copy the file, paste it in, done.
+
+---
+
+## Quick start (30 seconds)
+
+```bash
+# Claude Code
+cp mythos-harness.md ~/.claude/rules/
+
+# Codex CLI, Hermes, OpenClaw, or any custom harness with a system-prompt file
+cat mythos-harness.md >> your-system-prompt.md
+```
+
+That is the entire install. No SDK, no runtime, no lockfile, no build step. If it does not improve the next coding task you care about, remove the file and you are back where you started.
 
 ---
 
@@ -59,6 +79,14 @@ Four short sections:
 4. **Clean execution** — finish or revert; before declaring done, list what was run, what was observed, what was not checked.
 
 Full text: [`mythos-harness.md`](./mythos-harness.md).
+
+## How the four rules reshape agent behavior
+
+<p align="center">
+  <img src="./assets/before-after.svg" alt="Before and after chart showing how MYTHOS Harness changes coding-agent behavior across target selection, uncertainty tagging, abstraction restraint, and execution discipline." width="100%" />
+</p>
+
+The doctrine does not tell the agent *what* to build. It constrains *how* the agent reasons before and after the edit. That is why a four-rule file can move a benchmark: the failures it targets are behavioral, not intellectual.
 
 ---
 
@@ -100,6 +128,21 @@ Honest read of the numbers:
 - A dual-model executor+judge arrangement (A6) beat plain base Opus, but did not beat Opus 4.7 + MYTHOS Harness on this pilot.
 - The win is real but modest. This package supports a narrow claim of **observed gains for Opus 4.7 + MYTHOS Harness in these small-sample runs**, not a statistical or state-of-the-art claim.
 - Re-run it on your own suite if you want stronger confidence.
+
+## Works with Claude Code, Codex, Hermes, OpenClaw, and custom agent harnesses
+
+MYTHOS Harness is a plain Markdown rule file. It is naturally compatible with:
+
+- **Claude Code** and other Anthropic-style coding-agent workflows
+- **Codex CLI** and OpenAI-style coding harnesses
+- **Hermes** and **OpenClaw** style orchestrators that layer additive rule files
+- **Custom orchestrators** running Opus, Sonnet, GPT-class models, or other capable coding agents
+
+It is not tied to one model family. Opus 4.7 is simply where the strongest measured evidence lives right now.
+
+<p align="center">
+  <img src="./assets/representation-art.svg" alt="MYTHOS Harness representation art showing a named target vector entering a bronze reticle, uncertainty tags, and a grounded execution baseline." width="100%" />
+</p>
 
 ---
 
@@ -150,6 +193,7 @@ Issues, PRs, and "here is what broke on my setup" notes are all welcome.
 - [`README.md`](./README.md) — this file.
 - [`DISCLAIMER.md`](./DISCLAIMER.md) — non-affiliation and benchmark-scope notice.
 - [`LICENSE`](./LICENSE) — MIT.
+- [`assets/`](./assets/) — benchmark graphics, behavior diagrams, and README visual assets.
 - [`benchmarks/CORE-HARNESS-BENCHMARKS.md`](./benchmarks/CORE-HARNESS-BENCHMARKS.md) — harness-focused benchmark evidence.
 - [`benchmarks/PILOT-A1-A6.md`](./benchmarks/PILOT-A1-A6.md) — separate combined-workflow pilot.
 - [`benchmarks/PILOT-A1-A6-summary.json`](./benchmarks/PILOT-A1-A6-summary.json) — machine-readable summary of the combined-workflow pilot.

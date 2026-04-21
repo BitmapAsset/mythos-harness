@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="t d">
+  <title id="t">Before and after behavior with MYTHOS Harness</title>
+  <desc id="d">Two-column contrast showing common coding-agent failure modes without MYTHOS Harness and disciplined behavior with Opus 4.7 plus MYTHOS Harness.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0c11"/>
+      <stop offset="100%" stop-color="#06070a"/>
+    </linearGradient>
+    <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="75%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#c8a86b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#c8a86b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="980" cy="360" r="420" fill="url(#glow)"/>
+
+  <g stroke="#c7ccd8" stroke-opacity="0.18" fill="none">
+    <path d="M 40 40 L 40 80 M 40 40 L 80 40"/>
+    <path d="M 1240 40 L 1240 80 M 1240 40 L 1200 40"/>
+    <path d="M 40 680 L 40 640 M 40 680 L 80 680"/>
+    <path d="M 1240 680 L 1240 640 M 1240 680 L 1200 680"/>
+  </g>
+
+  <text x="60" y="72" fill="#8f97ab" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.3">BEHAVIORAL DIFFERENCE · WHAT THE FOUR RULES ACTUALLY CHANGE</text>
+  <line x1="640" y1="110" x2="640" y2="680" stroke="#c8a86b" stroke-opacity="0.20" stroke-dasharray="2 10"/>
+
+  <text x="60" y="138" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="30">Without MYTHOS Harness</text>
+  <text x="680" y="138" fill="#f4e2b6" font-family="ui-serif, Georgia, serif" font-size="30">With Opus 4.7 + MYTHOS Harness</text>
+
+  <g transform="translate(60 182)">
+    <g transform="translate(0 0)">
+      <text x="0" y="0" fill="#5a6178" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">01 · STRATEGIC DEPTH</text>
+      <rect x="0" y="18" width="520" height="86" rx="8" fill="#10131a" stroke="#283042"/>
+      <text x="18" y="48" fill="#c7ccd8" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13">“Fix the retry bug.”</text>
+      <text x="18" y="78" fill="#8f97ab" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">Greps the repo and edits the first plausible file. Wrong caller. Wrong symptom.</text>
+    </g>
+
+    <g transform="translate(0 130)">
+      <text x="0" y="0" fill="#5a6178" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">02 · EPISTEMIC HONESTY</text>
+      <rect x="0" y="18" width="520" height="86" rx="8" fill="#10131a" stroke="#283042"/>
+      <text x="18" y="48" fill="#c7ccd8" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13">“That path should work.”</text>
+      <text x="18" y="78" fill="#8f97ab" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">A guess gets repeated until it sounds known.</text>
+    </g>
+
+    <g transform="translate(0 260)">
+      <text x="0" y="0" fill="#5a6178" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">03 · ABSTRACTION RESTRAINT</text>
+      <rect x="0" y="18" width="520" height="86" rx="8" fill="#10131a" stroke="#283042"/>
+      <text x="18" y="48" fill="#c7ccd8" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13">+ RetryStrategyFactoryBuilder</text>
+      <text x="18" y="78" fill="#8f97ab" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">One caller. No named reason. More moving parts than the task needed.</text>
+    </g>
+
+    <g transform="translate(0 390)">
+      <text x="0" y="0" fill="#5a6178" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">04 · CLEAN EXECUTION</text>
+      <rect x="0" y="18" width="520" height="86" rx="8" fill="#10131a" stroke="#283042"/>
+      <text x="18" y="48" fill="#c7ccd8" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13">“Done.”</text>
+      <text x="18" y="78" fill="#8f97ab" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">No tests run. No output read. Half-wired state still in the tree.</text>
+    </g>
+  </g>
+
+  <g transform="translate(680 182)">
+    <g transform="translate(0 0)">
+      <text x="0" y="0" fill="#c8a86b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">01 · STRATEGIC DEPTH</text>
+      <rect x="0" y="18" width="540" height="86" rx="8" fill="#10131a" stroke="#c8a86b" stroke-opacity="0.28"/>
+      <text x="18" y="48" fill="#e6d5ad" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.4">TARGET · NAMED</text>
+      <text x="18" y="78" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">Restates the exact file, caller, or symptom before touching anything.</text>
+    </g>
+
+    <g transform="translate(0 130)">
+      <text x="0" y="0" fill="#c8a86b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">02 · EPISTEMIC HONESTY</text>
+      <rect x="0" y="18" width="540" height="86" rx="8" fill="#10131a" stroke="#c8a86b" stroke-opacity="0.28"/>
+      <text x="18" y="48" fill="#e6d5ad" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.4">KNOWN · INFERRED · GUESSED</text>
+      <text x="18" y="78" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">Leaves uncertainty visible. “Haven’t checked X” beats “X should work.”</text>
+    </g>
+
+    <g transform="translate(0 260)">
+      <text x="0" y="0" fill="#c8a86b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">03 · ABSTRACTION RESTRAINT</text>
+      <rect x="0" y="18" width="540" height="86" rx="8" fill="#10131a" stroke="#c8a86b" stroke-opacity="0.28"/>
+      <text x="18" y="48" fill="#e6d5ad" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.4">DUPLICATE UNTIL TWO REAL CALLERS</text>
+      <text x="18" y="78" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">Adds an abstraction only when the code can name the actual tradeoff.</text>
+    </g>
+
+    <g transform="translate(0 390)">
+      <text x="0" y="0" fill="#c8a86b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">04 · CLEAN EXECUTION</text>
+      <rect x="0" y="18" width="540" height="86" rx="8" fill="#10131a" stroke="#c8a86b" stroke-opacity="0.28"/>
+      <text x="18" y="48" fill="#e6d5ad" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.4">RAN · OBSERVED · NOT-CHECKED</text>
+      <text x="18" y="78" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">Finishes or reverts. If verification did not happen, says “unverified” plainly.</text>
+    </g>
+  </g>
+</svg>

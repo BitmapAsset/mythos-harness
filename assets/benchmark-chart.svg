@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-labelledby="t d">
+  <title id="t">Opus 4.7 + MYTHOS Harness benchmark summary</title>
+  <desc id="d">Modern benchmark card showing base Opus 4.7 versus Opus 4.7 plus MYTHOS Harness. Task wins move from 1 of 8 to 7 of 8, with honest average score bars at 21.00 and 22.88 on a 0 to 30 axis.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0c11"/>
+      <stop offset="100%" stop-color="#06070a"/>
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7f6130"/>
+      <stop offset="100%" stop-color="#e0c28d"/>
+    </linearGradient>
+    <linearGradient id="slate" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b4457"/>
+      <stop offset="100%" stop-color="#66728b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#c8a86b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c8a86b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <circle cx="980" cy="300" r="380" fill="url(#glow)"/>
+
+  <g stroke="#c7ccd8" stroke-opacity="0.18" fill="none">
+    <path d="M 40 40 L 40 80 M 40 40 L 80 40"/>
+    <path d="M 1240 40 L 1240 80 M 1240 40 L 1200 40"/>
+    <path d="M 40 600 L 40 560 M 40 600 L 80 600"/>
+    <path d="M 1240 600 L 1240 560 M 1240 600 L 1200 600"/>
+  </g>
+
+  <text x="60" y="72" fill="#8f97ab" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="2.3">CORE BENCHMARK · SMALL SAMPLE · DIRECTIONAL</text>
+  <text x="60" y="132" fill="#f2f3f7" font-family="ui-serif, Georgia, serif" font-size="36">Opus 4.7 + MYTHOS Harness flips the task-win count.</text>
+  <text x="60" y="166" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="18" font-style="italic">Average-score gap is modest. The 1/8 → 7/8 swing is the signal people remember.</text>
+
+  <g transform="translate(60 220)">
+    <text x="0" y="0" fill="#c8a86b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4">TASK WINS · SAME 8 TASKS</text>
+
+    <g transform="translate(0 36)">
+      <text x="0" y="-10" fill="#8f97ab" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">BASE OPUS 4.7</text>
+      <g>
+        <rect x="0" y="0" width="54" height="54" rx="6" fill="url(#slate)"/>
+        <g fill="#12161e" stroke="#394255">
+          <rect x="66" y="0" width="54" height="54" rx="6"/>
+          <rect x="132" y="0" width="54" height="54" rx="6"/>
+          <rect x="198" y="0" width="54" height="54" rx="6"/>
+          <rect x="264" y="0" width="54" height="54" rx="6"/>
+          <rect x="330" y="0" width="54" height="54" rx="6"/>
+          <rect x="396" y="0" width="54" height="54" rx="6"/>
+          <rect x="462" y="0" width="54" height="54" rx="6"/>
+        </g>
+      </g>
+      <text x="0" y="92" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="30">1<tspan fill="#5a6178" font-size="18"> / 8 wins</tspan></text>
+    </g>
+
+    <g transform="translate(0 170)">
+      <text x="0" y="-10" fill="#e0c28d" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">OPUS 4.7 + MYTHOS HARNESS</text>
+      <g>
+        <g fill="url(#bronze)">
+          <rect x="0" y="0" width="54" height="54" rx="6"/>
+          <rect x="66" y="0" width="54" height="54" rx="6"/>
+          <rect x="132" y="0" width="54" height="54" rx="6"/>
+          <rect x="198" y="0" width="54" height="54" rx="6"/>
+          <rect x="264" y="0" width="54" height="54" rx="6"/>
+          <rect x="330" y="0" width="54" height="54" rx="6"/>
+          <rect x="396" y="0" width="54" height="54" rx="6"/>
+        </g>
+        <rect x="462" y="0" width="54" height="54" rx="6" fill="#12161e" stroke="#394255"/>
+      </g>
+      <text x="0" y="92" fill="#f4e2b6" font-family="ui-serif, Georgia, serif" font-size="30">7<tspan fill="#5a6178" font-size="18"> / 8 wins</tspan></text>
+    </g>
+  </g>
+
+  <g transform="translate(660 220)">
+    <text x="0" y="0" fill="#c8a86b" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4">AVERAGE SCORE · HONEST 0–30 AXIS</text>
+    <g transform="translate(0 34)">
+      <g stroke="#434b5c" stroke-opacity="0.35">
+        <line x1="0" y1="0" x2="520" y2="0"/>
+        <line x1="173" y1="0" x2="173" y2="188"/>
+        <line x1="346" y1="0" x2="346" y2="188"/>
+        <line x1="520" y1="0" x2="520" y2="188"/>
+      </g>
+      <g fill="#5a6178" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11">
+        <text x="0" y="-10">0</text>
+        <text x="164" y="-10">10</text>
+        <text x="337" y="-10">20</text>
+        <text x="511" y="-10">30</text>
+      </g>
+
+      <text x="0" y="34" fill="#8f97ab" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">BASE OPUS 4.7</text>
+      <rect x="0" y="46" width="520" height="24" rx="999" fill="#12161e" stroke="#394255"/>
+      <rect x="0" y="46" width="364" height="24" rx="999" fill="url(#slate)"/>
+      <text x="378" y="64" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="20">21.00</text>
+
+      <text x="0" y="116" fill="#e0c28d" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">OPUS 4.7 + MYTHOS HARNESS</text>
+      <rect x="0" y="128" width="520" height="24" rx="999" fill="#12161e" stroke="#c8a86b" stroke-opacity="0.45"/>
+      <rect x="0" y="128" width="397" height="24" rx="999" fill="url(#bronze)"/>
+      <text x="411" y="146" fill="#f4e2b6" font-family="ui-serif, Georgia, serif" font-size="20">22.88</text>
+
+      <rect x="0" y="180" width="520" height="82" rx="8" fill="#0d1016" stroke="#c8a86b" stroke-opacity="0.25"/>
+      <text x="18" y="206" fill="#8f97ab" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.1">HONEST READ</text>
+      <text x="18" y="236" fill="#f0d8aa" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">+1.88 avg / task · +6 task wins</text>
+      <text x="18" y="260" fill="#c7ccd8" font-family="ui-serif, Georgia, serif" font-size="15" font-style="italic">The bronze lead is real. The scale is honest. Re-run on your own suite before relying on it.</text>
+    </g>
+  </g>
+
+  <text x="60" y="610" fill="#5a6178" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.2">SOURCE · benchmarks/CORE-HARNESS-BENCHMARKS.md · SMALL SAMPLE · SINGLE JUDGE</text>
+</svg>
