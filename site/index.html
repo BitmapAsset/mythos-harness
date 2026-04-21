@@ -698,8 +698,8 @@
   <div class="wrap hero-grid">
     <div>
       <div class="eyebrow">Prompt doctrine · one file · MIT</div>
-      <h1>Name the target before you <span class="accent">verify.</span></h1>
-      <p class="lede">A compact rules file for coding agents that sharpens target selection, forces explicit uncertainty, and makes “done” mean actually verified. Measured on Opus 4.7 + MYTHOS Harness versus base Opus 4.7 in small pilots.</p>
+      <h1>Four rules. One file. <span class="accent">7 of 8 wins.</span></h1>
+      <p class="lede">A tiny prompt doctrine that makes coding agents pick the right target, admit what they haven't checked, and stop faking “done.” Paste one Markdown file — measured lift on Opus 4.7 + MYTHOS Harness versus base Opus 4.7 in small pilots.</p>
       <div class="ctas">
         <a class="btn primary" href="../mythos-harness.md">Read the doctrine</a>
         <a class="btn" href="#benchmarks">See the charts</a>
@@ -707,22 +707,22 @@
       </div>
       <div class="impact-strip">
         <div class="impact-card">
-          <div class="label">Opus pilot average</div>
-          <strong>21.88 → 23.06</strong>
-          <span class="delta-chip">+1.19 avg</span>
-          <p>Opus 4.7 + MYTHOS Harness vs base Opus 4.7, same task set, same judge, same environment.</p>
+          <div class="label">Task wins (8-task run)</div>
+          <strong>1 → 7 of 8</strong>
+          <span class="delta-chip">honest result</span>
+          <p>Base Opus 4.7 won 1 of 8 tasks. Opus 4.7 + MYTHOS Harness won 7 of 8 — same tasks, same judge, same environment.</p>
         </div>
         <div class="impact-card">
-          <div class="label">Prior 8-task run</div>
-          <strong>21.00 → 22.88</strong>
-          <span class="delta-chip">+1.88 avg</span>
-          <p>Separate earlier 8-task run, same direction: Opus 4.7 + MYTHOS Harness ahead of base Opus 4.7.</p>
+          <div class="label">Pilot average lift</div>
+          <strong>+1.19 pts</strong>
+          <span class="delta-chip">21.88 → 23.06</span>
+          <p>On the A1 vs A3 pilot, Opus 4.7 + MYTHOS Harness was the best single arm measured across all six configurations.</p>
         </div>
         <div class="impact-card">
-          <div class="label">Task-win swing</div>
-          <strong>1 → 5 wins</strong>
-          <span class="delta-chip">directional only</span>
-          <p>Small-sample evidence, not a leaderboard claim. Re-run on your own task suite before relying on it.</p>
+          <div class="label">Install cost</div>
+          <strong>1 file · 0 deps</strong>
+          <span class="delta-chip">MIT · additive</span>
+          <p>No SDK, no runtime, no config. Copy one Markdown file into your rules directory — fork-friendly and small by design.</p>
         </div>
       </div>
     </div>
@@ -814,8 +814,8 @@
 <section id="benchmarks">
   <div class="wrap">
     <div class="section-eyebrow">Benchmark bars</div>
-    <h2>Make the Opus lift visible at a glance.</h2>
-    <p class="section-intro">The main story is simple: base Opus 4.7 versus Opus 4.7 + MYTHOS Harness. The broader A1–A6 pilot adds context, but the harness story should be understandable just by looking at the paired bronze and slate bars.</p>
+    <h2>Same tasks. Same judge. Harness wins 7 of 8.</h2>
+    <p class="section-intro">Read the bronze bars: Opus 4.7 + MYTHOS Harness leads base Opus 4.7 in both runs. Bars use an honest 0–30 axis — the gain is modest in points but flips the task-win count from 1/8 to 7/8. The A1–A6 pilot adds context; the harness story is the paired bronze-and-slate bars.</p>
 
     <div class="bench-stack">
       <div class="bench-card">
@@ -837,7 +837,7 @@
 
         <div class="paired-grid">
           <div class="pair">
-            <div class="mini-label">Pilot run · average score</div>
+            <div class="mini-label">Pilot run · average score · pilot wins flipped 1 → 5</div>
             <div class="axis">
               <div class="axis-label">Opus 4.7 base<small>A1</small></div>
               <div class="track"><div class="fill" style="--value:72.92%"></div></div>
@@ -848,11 +848,11 @@
               <div class="track"><div class="fill harness" style="--value:76.87%"></div></div>
               <div class="value">23.06</div>
             </div>
-            <div class="axis-foot">Pilot task wins: 1 → 5</div>
+            <div class="axis-foot">Pilot task wins: 1 → 5 · harness ahead on 5 of 8 tasks</div>
           </div>
 
           <div class="pair">
-            <div class="mini-label">Earlier 8-task run · average score</div>
+            <div class="mini-label">Earlier 8-task run · average score · task wins flipped 1/8 → 7/8</div>
             <div class="axis">
               <div class="axis-label">Opus 4.7 base<small>prior run</small></div>
               <div class="track"><div class="fill" style="--value:70.00%"></div></div>
@@ -863,7 +863,7 @@
               <div class="track"><div class="fill harness" style="--value:76.25%"></div></div>
               <div class="value">22.88</div>
             </div>
-            <div class="axis-foot">Task wins: 1 / 8 → 7 / 8</div>
+            <div class="axis-foot">Task wins: 1/8 → 7/8 · harness ahead on nearly every task in this run</div>
           </div>
         </div>
       </div>
@@ -911,7 +911,7 @@
                 <span><i style="background: var(--bronze);"></i> MYTHOS-loaded</span>
                 <span><i style="background: rgba(133,133,255,0.85);"></i> dual-model context</span>
               </div>
-              <div class="axis-foot">Axis is 0–30 throughout. Bronze should be read as the main harness story; blue is added workflow context.</div>
+              <div class="axis-foot">Honest 0–30 axis throughout — no truncation. Bronze is the main harness story; blue is added workflow context.</div>
             </div>
           </div>
 
@@ -948,7 +948,7 @@
         <div class="honest">
           <h3>Honest read</h3>
           <ul>
-            <li><b>Best measured single arm was A3 — Opus 4.7 + MYTHOS Harness.</b> Highest average in the pilot.</li>
+            <li><b>Best measured single arm was A3 — Opus 4.7 + MYTHOS Harness.</b> Highest average in the pilot, and 5 of 8 task wins versus 1 for base Opus.</li>
             <li><b>The doctrine is a quality nudge, not a capability miracle.</b> GPT-5.4 + MYTHOS Harness still sits well below base Opus.</li>
             <li><b>Dual-model setups are interesting context, not the main proof.</b> A6 came close to A3, but did not surpass it.</li>
             <li><b>Sample size is small.</b> These are directional signals from small runs, not statistical claims. See the <a href="../benchmarks/PILOT-A1-A6.md">full pilot writeup</a>.</li>

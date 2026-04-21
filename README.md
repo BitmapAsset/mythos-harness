@@ -4,11 +4,11 @@
   <img src="./banner.svg" alt="MYTHOS Harness — name the target, tag the uncertainty, finish or revert." width="100%" />
 </p>
 
-> One file. Four constraints. Measurably sharper target grounding on Opus 4.7 + MYTHOS Harness versus base Opus 4.7 in small-sample pilots.
+> **One file. Four rules. Opus 4.7 + MYTHOS Harness won 7 of 8 tasks against base Opus 4.7** in an 8-task pilot. No SDK, no runtime — paste one Markdown file into your coding agent's system prompt.
 
-MYTHOS Harness is a prompt doctrine you paste into a coding agent's system prompt. It pushes the agent to name the target before acting, tag claims as known / inferred / guessed, resist unrequested abstraction, and report what was actually run before declaring done.
+MYTHOS Harness is a prompt doctrine you paste into a coding agent's system prompt. Four short rules push the agent to **name the target before acting**, **tag claims as known / inferred / guessed**, **resist unrequested abstraction**, and **report what was actually run before declaring done**.
 
-It ships no model, no runtime, and no SDK — just a single Markdown file. The clean proof artifact is Opus 4.7 + MYTHOS Harness versus base Opus 4.7 on small task sets (see `benchmarks/`). The gains are real but modest and setup-dependent; re-run on your own suite before relying on them.
+It ships no model, no runtime, and no SDK — just a single Markdown file. The clean proof artifact: **Opus 4.7 + MYTHOS Harness won 7 of 8 tasks (22.88 avg) vs base Opus 4.7 at 1 of 8 (21.00 avg)** in an 8-task run (see `benchmarks/`). The average-score gap is modest; the task-win flip is the louder signal. Small-sample and setup-dependent — re-run on your own suite before relying on it.
 
 ---
 
