@@ -514,6 +514,10 @@
         rgba(255,255,255,0.05) 67.43%,
         rgba(255,255,255,0.05) 100%);
   }
+  .axis.base .track { opacity: 0.82; }
+  .axis.harness .track {
+    box-shadow: 0 0 0 1px rgba(200,168,107,0.18), 0 0 20px rgba(200,168,107,0.08);
+  }
   .fill {
     position: absolute;
     inset: 0 auto 0 0;
@@ -534,6 +538,21 @@
     font-family: var(--mono);
     font-size: 11px;
     color: var(--ink-mute);
+  }
+  .pair-delta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 7px 11px;
+    border-radius: 999px;
+    border: 1px solid rgba(200,168,107,0.30);
+    background: rgba(200,168,107,0.10);
+    color: #f0d8aa;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
   }
 
   .context-grid {
@@ -838,31 +857,33 @@
         <div class="paired-grid">
           <div class="pair">
             <div class="mini-label">Pilot run · average score · pilot wins flipped 1 → 5</div>
-            <div class="axis">
+            <div class="axis base">
               <div class="axis-label">Opus 4.7 base<small>A1</small></div>
               <div class="track"><div class="fill" style="--value:72.92%"></div></div>
               <div class="value">21.88</div>
             </div>
-            <div class="axis">
+            <div class="axis harness">
               <div class="axis-label">Opus 4.7 + MYTHOS Harness<small>A3</small></div>
               <div class="track"><div class="fill harness" style="--value:76.87%"></div></div>
               <div class="value">23.06</div>
             </div>
+            <div class="pair-delta">Lead · +5.4% avg / task</div>
             <div class="axis-foot">Pilot task wins: 1 → 5 · harness ahead on 5 of 8 tasks</div>
           </div>
 
           <div class="pair">
             <div class="mini-label">Earlier 8-task run · average score · task wins flipped 1/8 → 7/8</div>
-            <div class="axis">
+            <div class="axis base">
               <div class="axis-label">Opus 4.7 base<small>prior run</small></div>
               <div class="track"><div class="fill" style="--value:70.00%"></div></div>
               <div class="value">21.00</div>
             </div>
-            <div class="axis">
+            <div class="axis harness">
               <div class="axis-label">Opus 4.7 + MYTHOS Harness<small>prior run</small></div>
               <div class="track"><div class="fill harness" style="--value:76.25%"></div></div>
               <div class="value">22.88</div>
             </div>
+            <div class="pair-delta">Lead · +8.9% avg / task</div>
             <div class="axis-foot">Task wins: 1/8 → 7/8 · harness ahead on nearly every task in this run</div>
           </div>
         </div>
